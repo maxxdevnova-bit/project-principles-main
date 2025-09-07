@@ -1,0 +1,10 @@
+# dependencies
+/node_modules
+
+# vitepress related files
+/docs/.vitepress/cache
+/docs/.vitepress/dist
+
+# IDE related files
+/.idea
+
